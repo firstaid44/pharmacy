@@ -17,7 +17,7 @@ var ALERT_CONFIG = {
   SHEET_ID          : "1fs5n152ldHykHsN1iY3bMOfrxZ4PAcjAR48gEEEW5lU",
   SCRIPT_URL        : "https://script.google.com/macros/s/AKfycbyiH9Es7y5RfKU31kMaIikz6BTjPCb18WeX_5N1QaNSoomp_MEcT1R6eds_vfPNsoOy/exec",
   LINE_TOKEN        : "SD/6GeIbNfml+A0DR9uKjwfcqXvwWucDJhDGQ9gL3k2eC+ChCV81Itkak0kM1H5qpk6jdWH/Kdi5LOpJmYSqKQMT/V1FZtyvovVoXmPGfqAGtCSturx7TQQoNWsyhvWUDxeW7CVBH1gv7b+Ljc/meQdB04t89/1O/w1cDnyilFU=",
-  LINE_TO           : "Ue71b0d837c323702f34855f1e467d01d",
+  LINE_TO           : "Cfbf0c9fdbcf1091fda166ee6f3100fdd",  // กลุ่ม LINE เดียวกับแจ้งเตือนหญิงคลอด PCU
   EXPIRE_MONTHS     : 6,          // สแกนยาที่หมดอายุภายในกี่เดือน (คลังยาใน)
   OUTER_EXPIRE_MONTHS: 1,         // คลังยานอก: แจ้งเฉพาะ ≤ 1 เดือน (หมดอายุแล้ว + ใกล้หมด)
   LOW_INCLUDE_EQUAL : true,       // true = แจ้งเมื่อคงเหลือ "≤" จุดสั่งซื้อ

@@ -10489,7 +10489,12 @@ function exitQuickScanMode(){
 
 // ── START ─────────────────────────────────────────────────────
 // init LINE badge
+const LINE_GROUP_ID='Cfbf0c9fdbcf1091fda166ee6f3100fdd'; // กลุ่มเดียวกับแจ้งเตือนหญิงคลอด PCU
 (()=>{
+  try{
+    const cur=(localStorage.getItem('line_to')||'').trim();
+    if(!cur||cur==='Ue71b0d837c323702f34855f1e467d01d')localStorage.setItem('line_to',LINE_GROUP_ID);
+  }catch(e){}
   const t=localStorage.getItem('line_token')||'';
   const id=localStorage.getItem('line_to')||'';
   const on=localStorage.getItem('line_enabled')==='true';
